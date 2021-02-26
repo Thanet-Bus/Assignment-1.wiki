@@ -40,4 +40,6 @@
 
 ![](https://github.com/Thanet-Bus/Assignment-1/blob/main/image_jenkins/robot2.jpg)
 
-![](https://github.com/Thanet-Bus/Assignment-1/blob/main/image_jenkins/settingrobot.jpg)
+![](https://github.com/Thanet-Bus/Assignment-1/blob/main/image_jenkins/code.jpg)
+
+สำหรับลงคำสั่งรัน robotframwork
